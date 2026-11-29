@@ -11,8 +11,8 @@
   },
   "homepage": "https://github.com/vardan-arm/tailwind-to-inline#readme",
   "funding": {
-    "type": "patreon",
-    "url": "https://www.patreon.com/vardan_live"
+    "type": "github",
+    "url": "https://github.com/sponsors/vardan-arm"
   },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

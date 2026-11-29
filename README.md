@@ -113,7 +113,7 @@ Contributions, issues, and feature requests are welcome!
 
 ### Support
 
-If you find this package useful, you can support it on [Patreon](https://www.patreon.com/vardan_live). Thanks ❤️
+If you find this package useful, you can support it via GitHub Sponsors with a [one-time donation](https://github.com/sponsors/vardan-arm?frequency=one-time) or a [monthly sponsorship](https://github.com/sponsors/vardan-arm?frequency=recurring). Thanks ❤️
 
 ### License
 
